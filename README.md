@@ -54,11 +54,11 @@
 
 <table>
   <tr>
-    <td width="200"><b>Bahasa</b></td>
+    <td width="200"><b>Bahasa Pemrograman</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,kotlin,python,java,php&theme=dark">
-        <img src="https://skillicons.dev/icons?i=html,css,js,kotlin,python,java,php&theme=light" height="40" alt="HTML, CSS, JavaScript, Kotlin, Python, Java, PHP">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,kotlin,python,java,php,css&theme=dark">
+        <img src="https://skillicons.dev/icons?i=js,kotlin,python,java,php,css&theme=light" height="40" alt="JavaScript, Kotlin, Python, Java, PHP, CSS">
       </picture>
     </td>
   </tr>
